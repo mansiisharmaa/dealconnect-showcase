@@ -3,7 +3,18 @@
 > A Flutter app where dealers list rental properties, admins approve them, and customers browse and save them. Built on Firebase.
 > **This is a project showcase. The source code lives in a private repository.**
 
-**Live demo:** https://mansiisharmaa.github.io/dealconnect-demo/ (demo customer and dealer sign-ins are in the [demo repo](https://github.com/mansiisharmaa/dealconnect-demo#sign-in))
+**Live demo:** https://mansiisharmaa.github.io/dealconnect-demo/
+
+## Sign in
+
+The live demo runs in the browser on fictional sample listings. Use one of these demo accounts. The password is the same for all four: `Demo-2c648df9`
+
+| Role | Email | What you can do |
+| --- | --- | --- |
+| Customer | `riya.customer@example.com` | Browse, search and filter listings, and save favorites |
+| Customer | `karan.customer@example.com` | The same, with a different set of favorites |
+| Dealer | `aman.dealer@example.com` | See your own listings and add new ones, which wait for admin approval |
+| Dealer | `simran.dealer@example.com` | The same, with a different set of listings |
 
 ---
 
